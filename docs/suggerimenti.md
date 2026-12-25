@@ -1,4 +1,4 @@
-# Come funzionano i suggerimenti
+### Come funzionano i suggerimenti
 
 Sweep suggerisce un file solo se ha una prova, e scrive sempre il motivo. Nel dubbio non dice niente. Decidi sempre tu: da solo non cestina nulla.
 
@@ -11,11 +11,11 @@ Sweep suggerisce un file solo se ha una prova, e scrive sempre il motivo. Nel du
 
 Con **Confronta** controlli da te i due file prima di scegliere.
 
-## Cosa non suggerisce mai
+#### Cosa non suggerisce mai
 
 - File sotto 1 MB.
 - Documenti personali, riconosciuti dal nome: contratti, carta d'identità, passaporto, certificati.
 
-## Cosa impara
+#### Cosa impara
 
 Solo contatori, per tipo di file e sito di provenienza, mai i nomi. Se recuperi un file, toglie anche quello che aveva imparato. Puoi spegnere questa funzione o azzerarla dalle impostazioni.

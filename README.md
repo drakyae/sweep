@@ -18,34 +18,26 @@ Sweep divide i file per tipo e mostra subito **cosa pesa di più**. Da lì puoi 
 
 <br>
 
-## Cosa fa
+### Cosa fa
 
 - **Lista** per decidere tanti file insieme, **Swipe** per vederne uno alla volta.
+- **Cartelle**: ogni tipo di file ha la sua, e vedi cosa c'è dentro prima di aprirla.
 - **Suggerimenti**: i file di cui puoi fare a meno, come doppioni e installer di app già installate. Ognuno con il [suo motivo](docs/suggerimenti.md).
 - **Anteprime** di foto, video, PDF, documenti, codice e caratteri.
 - **Ricerca** nella cartella e in tutte le sue sottocartelle.
 - **Cestino**: quello che cestini si recupera, finché non lo svuoti.
 
-<table>
-<tr>
-<td width="50%"><img src="docs/images/kinds.webp" alt="Le cartelle di vetro colorate, una per ogni tipo di file"></td>
-<td width="50%"><img src="docs/images/folder.webp" alt="Cosa c'è dentro una cartella, diviso per tipo e peso"></td>
-</tr>
-<tr>
-<td align="center">Ogni tipo di file ha la sua cartella</td>
-<td align="center">Cosa c'è dentro, prima di aprirla</td>
-</tr>
-</table>
+<img src="docs/images/folders.webp" alt="Le cartelle di vetro colorate, una per tipo di file, e cosa c'è dentro una cartella">
 
 <br>
 
-## Installazione
+### Installazione
 
 1. [Scarica Sweep](https://github.com/drakyae/sweep/releases/latest/download/Sweep.dmg) e apri il file.
 2. Trascina Sweep nella cartella Applicazioni.
 3. Aprila da lì.
 
-### La prima volta
+#### La prima volta
 
 Sweep non è ancora verificata da Apple, quindi al primo avvio il Mac la blocca. Per aprirla:
 
@@ -57,7 +49,7 @@ Dopo si apre con un doppio clic. Il Mac può anche chiederti il permesso di legg
 
 <br>
 
-## Tasti
+### Tasti
 
 | Tasto | Azione |
 |---|---|
@@ -73,7 +65,7 @@ Dopo si apre con un doppio clic. Il Mac può anche chiederti il permesso di legg
 
 <br>
 
-## Privacy
+### Privacy
 
 Sweep lavora solo sul tuo Mac: niente account, niente statistiche, nessun file inviato. Per imparare tiene dei contatori, per esempio quanti `.dmg` hai cestinato, mai i nomi dei file. Li azzeri dalle impostazioni. Per poterli recuperare, ricorda dove sono i file che hai cestinato finché non svuoti il Cestino.
 
@@ -81,7 +73,7 @@ Internet serve solo se guardi l'anteprima di una pagina web creata da te, per ca
 
 <br>
 
-## Codice
+### Codice
 
 Scritta in SwiftUI, senza librerie esterne. Per costruirla da te parti da [docs/sviluppo.md](docs/sviluppo.md). Le novità di ogni versione sono in [CHANGELOG.md](CHANGELOG.md).
 

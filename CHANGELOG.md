@@ -1,6 +1,6 @@
-# Novità
+### Novità
 
-## 2.0, 25 dicembre 2026
+#### 2.0, 25 dicembre 2026
 
 Prima versione pubblica.
 

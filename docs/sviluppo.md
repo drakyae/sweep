@@ -1,4 +1,4 @@
-# Costruire Sweep
+### Costruire Sweep
 
 Servono i Command Line Tools di Xcode (`xcode-select --install`). Nessuna libreria esterna.
 
@@ -14,13 +14,13 @@ Servono i Command Line Tools di Xcode (`xcode-select --install`). Nessuna librer
 
 `make test` e `make preview` chiedono anche `ffmpeg`, `make dmg` chiede `uv`. Si installano con Homebrew.
 
-## Dove sta cosa
+#### Dove sta cosa
 
 - `Sources/`: l'app. `Desk` contiene tutta la logica, `Page` è la finestra, `Reader` legge e pesa i file.
 - `Tools/`: prove, icona, finestra del dmg.
 - `Resources/`: icona, `Info.plist`, sfondo del dmg.
 
-## Regole che non cambiano
+#### Regole che non cambiano
 
 - I file vanno sempre nel Cestino. L'unica cosa che elimina davvero è «Svuota», dopo una conferma, e solo sui file cestinati con Sweep.
 - L'elenco non si riordina mentre decidi.
