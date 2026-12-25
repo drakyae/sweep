@@ -8,17 +8,11 @@
 
 <a href="https://github.com/drakyae/sweep/releases/latest/download/Sweep.dmg"><img src="docs/images/download.svg" width="220" alt="Scarica per Mac"></a><br><sub>Gratis · macOS 14 o più recente · Apple e Intel</sub>
 
-<br>
-
-<img src="docs/images/cover.webp" alt="Sweep aperta su un monitor, in vista Swipe">
-
 </div>
 
 <br>
 
 Sweep divide i file per tipo e mostra subito **cosa pesa di più**. Da lì puoi scorrere la **lista**, oppure passare allo **swipe** e decidere, un file alla volta, se cestinarlo, tenerlo o rimandarlo.
-
-<br>
 
 <img src="docs/images/list.webp" alt="La finestra di Sweep in vista Lista, che esce da una cartella di vetro blu">
 
