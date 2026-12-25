@@ -6,7 +6,7 @@
 
 <br>
 
-<a href="https://github.com/drakyae/sweep/releases/latest/download/Sweep.dmg"><img src="docs/images/download.svg" width="200" alt="Scarica per Mac"></a><br><sub>Gratis · macOS 14 o più recente · Apple e Intel</sub>
+<a href="https://github.com/drakyae/sweep/releases/latest/download/Sweep.dmg"><img src="docs/images/download.svg" width="220" alt="Scarica per Mac"></a><br><sub>Gratis · macOS 14 o più recente · Apple e Intel</sub>
 
 </div>
 
