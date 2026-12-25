@@ -16,6 +16,8 @@ Sweep divide i file per tipo e mostra subito **cosa pesa di più**. Da lì puoi 
 
 <img src="docs/images/list.webp" alt="La finestra di Sweep in vista Lista, che esce da una cartella di vetro blu">
 
+<br>
+
 ## Cosa fa
 
 - **Lista** per decidere tanti file insieme, **Swipe** per vederne uno alla volta.
@@ -35,6 +37,8 @@ Sweep divide i file per tipo e mostra subito **cosa pesa di più**. Da lì puoi 
 </tr>
 </table>
 
+<br>
+
 ## Installazione
 
 1. [Scarica Sweep](https://github.com/drakyae/sweep/releases/latest/download/Sweep.dmg) e apri il file.
@@ -51,6 +55,8 @@ Sweep non è ancora verificata da Apple, quindi al primo avvio il Mac la blocca.
 
 Dopo si apre con un doppio clic. Il Mac può anche chiederti il permesso di leggere la cartella che scegli.
 
+<br>
+
 ## Tasti
 
 | Tasto | Azione |
@@ -65,11 +71,15 @@ Dopo si apre con un doppio clic. Il Mac può anche chiederti il permesso di legg
 | `⌘O` | Cambia cartella |
 | `esc` | Chiudi, o esci dalla cartella |
 
+<br>
+
 ## Privacy
 
 Sweep lavora solo sul tuo Mac: niente account, niente statistiche, nessun file inviato. Per imparare tiene dei contatori, per esempio quanti `.dmg` hai cestinato, mai i nomi dei file. Li azzeri dalle impostazioni. Per poterli recuperare, ricorda dove sono i file che hai cestinato finché non svuoti il Cestino.
 
 Internet serve solo se guardi l'anteprima di una pagina web creata da te, per caricarne caratteri e script.
+
+<br>
 
 ## Codice
 
