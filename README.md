@@ -2,13 +2,11 @@
 
 <img src="docs/images/icon.png" width="112" alt="Icona di Sweep">
 
-# Sweep
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/title-dark.svg"><img src="docs/images/title-light.svg" width="160" alt="Sweep"></picture>
 
 L'app per Mac per liberare la cartella Download.
 
-<a href="https://github.com/drakyae/sweep/releases/latest/download/Sweep.dmg"><img src="docs/images/download.svg" width="220" alt="Scarica per Mac"></a>
-
-<sub>Gratis · macOS 14 o più recente · Apple e Intel</sub>
+<a href="https://github.com/drakyae/sweep/releases/latest/download/Sweep.dmg"><img src="docs/images/download.svg" width="220" alt="Scarica per Mac"></a><br><sub>Gratis · macOS 14 o più recente · Apple e Intel</sub>
 
 <br>
 
